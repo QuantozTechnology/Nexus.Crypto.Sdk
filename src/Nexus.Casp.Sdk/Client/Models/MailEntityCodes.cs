@@ -28,14 +28,6 @@ namespace Nexus.Casp.Client.Models
 #else
         public string CustomerCode { get; set; }
 #endif
-        /// <summary>Can only consist of A-Z a-z 0-9 . _ @ -</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? TokenPaymentCode { get; set; }
-#nullable restore
-#else
-        public string TokenPaymentCode { get; set; }
-#endif
         /// <summary>2 letters, 14 digits, 1 letter, 2 alphanumeric characters. Example: AB12345678901234CD5</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -64,7 +56,6 @@ namespace Nexus.Casp.Client.Models
             {
                 { "accountCode", n => { AccountCode = n.GetStringValue(); } },
                 { "customerCode", n => { CustomerCode = n.GetStringValue(); } },
-                { "tokenPaymentCode", n => { TokenPaymentCode = n.GetStringValue(); } },
                 { "transactionCode", n => { TransactionCode = n.GetStringValue(); } },
             };
         }
@@ -77,7 +68,6 @@ namespace Nexus.Casp.Client.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("accountCode", AccountCode);
             writer.WriteStringValue("customerCode", CustomerCode);
-            writer.WriteStringValue("tokenPaymentCode", TokenPaymentCode);
             writer.WriteStringValue("transactionCode", TransactionCode);
         }
     }

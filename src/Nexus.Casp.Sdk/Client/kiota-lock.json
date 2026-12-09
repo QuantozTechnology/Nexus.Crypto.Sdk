@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "C8E3059BC76B29CDA1A97F2F87825BAAFD898693D44A4CB6D2326155C6E1F04DFFDA4BBE2FB047F83355F60E7FF59EC731D6E809D85D267643F93CB94D80DBB3",
+  "descriptionHash": "370F210E7D26F3C5C595F48BBF8F1195CD76B5089C49F546B16AB66C4E3653D1FBA3B5AE88BB8B089CB1BE62CF2CD0BBCC7E5BCE6DD22354E9B0B743F46D7CCA",
   "descriptionLocation": "https://api.casp.quantoznexus.com/openapi/crypto/openapi.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.39.0",
   "clientClassName": "NexusClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Nexus.Casp.Client",
